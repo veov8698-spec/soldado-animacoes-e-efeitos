@@ -1,0 +1,36 @@
+{
+  "scale": 6.2,
+  "bboxMin": [
+    -2.344,
+    0,
+    -3.308
+  ],
+  "bboxMax": [
+    2.344,
+    3.899,
+    3.24
+  ],
+  "mouthLocal": [
+    0,
+    1.92,
+    2.95
+  ],
+  "bones": [
+    "Root",
+    "Spine",
+    "Chest",
+    "UpperJaw",
+    "HornArmL",
+    "HornArmR",
+    "TentBaseL",
+    "TentTipL",
+    "TentBaseR",
+    "TentTipR",
+    "TentMid",
+    "TentMidTip",
+    "LowerJaw",
+    "HumanHead",
+    "HumanArmL",
+    "HumanArmR"
+  ]
+}
